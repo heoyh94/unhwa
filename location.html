@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>위치 정보 이용 안내 (장소 도착 알림)</title>
+<style>
+  :root { --bg: #fffaf2; --ink: #2a2420; --soft: #6b625b; --line: #e7dccd; --accent: #c8402b; --card: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1b1815; --ink: #f1ebe3; --soft: #b3a99e; --line: #3a342e; --accent: #ff9478; --card: #24201c; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+  h1 { font-size: 1.6rem; line-height: 1.35; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  ul, ol { padding-left: 1.4em; }
+  li + li { margin-top: 4px; }
+  blockquote { margin: 16px 0; padding: 12px 16px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 6px; color: var(--soft); }
+  blockquote p { margin: 0; color: inherit; }
+  .table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.92rem; line-height: 1.6; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--soft); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap; }
+  nav { font-size: 0.9rem; margin-bottom: 24px; }
+  nav a { color: var(--soft); text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">← 약관·정책 모아 보기</a></nav>
+<h1>위치 정보 이용 안내 (장소 도착 알림)</h1>
+<p>시행일: 2026년 11월 28일</p>
+<p>운화의 &quot;장소 도착 알림&quot;은 이용자가 등록한 장소(회사, 집, 학교 등)에 도착했을 때 캐릭터가 한마디를 건네는 <strong>선택 기능</strong>입니다. 이 기능을 켜지 않아도 서비스를 그대로 이용할 수 있습니다. 이 안내는 「운화 이용약관」과 「개인정보 처리방침」의 일부입니다.</p>
+<h2>1. 위치 정보를 이렇게 씁니다</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>쓰는 정보</td>
+<td>이용자가 등록한 장소의 좌표와 이름, 기기의 현재 위치</td>
+</tr>
+<tr>
+<td>쓰는 목적</td>
+<td>등록한 장소에 들어왔는지 확인해 도착 알림을 보내는 것</td>
+</tr>
+<tr>
+<td><strong>처리하는 곳</strong></td>
+<td><strong>이용자의 기기 안에서만</strong> 처리합니다. 도착 여부는 기기의 운영체제가 판단하며, 알림도 기기에서 만들어집니다</td>
+</tr>
+<tr>
+<td><strong>회사 서버로 보내는 것</strong></td>
+<td><strong>없습니다.</strong> 장소의 좌표, 현재 위치, 도착한 사실과 시각을 회사의 서버나 다른 회사로 보내지 않으며, 회사는 이용자의 위치 정보를 수집하거나 보관하지 않습니다</td>
+</tr>
+<tr>
+<td>보관 기간</td>
+<td>등록한 장소는 이용자가 지울 때까지 기기에만 저장됩니다. 이동 경로나 도착 기록은 저장하지 않습니다</td>
+</tr>
+<tr>
+<td>광고 이용</td>
+<td>위치 정보를 광고나 분석에 쓰지 않습니다</td>
+</tr>
+</tbody></table></div>
+<h2>2. 필요한 권한</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>권한</th>
+<th>왜 필요한가요</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>위치 — 앱을 사용하는 동안</td>
+<td>지금 있는 곳을 장소로 등록할 때</td>
+</tr>
+<tr>
+<td>위치 — 항상</td>
+<td>앱을 닫아 둔 상태에서도 등록한 장소에 도착한 것을 알아채기 위해</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>권한은 이 기능을 처음 켤 때에만 요청하며, 요청하기 전에 이유를 먼저 설명합니다.</li>
+<li>&quot;항상&quot; 권한을 허용하지 않으면 장소 도착 알림만 받을 수 없고, 다른 기능은 그대로 이용할 수 있습니다.</li>
+</ul>
+<h2>3. 알림은 이만큼만 보냅니다</h2>
+<ul>
+<li>같은 장소에서는 하루 1번, 전체로는 하루 2번까지 보냅니다.</li>
+<li>알림에는 그날의 운세 한마디만 담기며, 장소의 주소나 좌표는 담기지 않습니다.</li>
+</ul>
+<h2>4. 끄거나 지우는 방법</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>하고 싶은 일</th>
+<th>방법</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>장소 도착 알림 끄기</td>
+<td>대화 화면 위의 캐릭터 &gt; 먼저 말 거는 일 &gt; 장소 도착 끄기</td>
+</tr>
+<tr>
+<td>등록한 장소 지우기</td>
+<td>나 &gt; 장소 &gt; 지울 장소 선택</td>
+</tr>
+<tr>
+<td>위치 권한 끄기</td>
+<td>기기의 설정 &gt; 운화 &gt; 위치 &gt; &quot;안 함&quot;</td>
+</tr>
+</tbody></table></div>
+<p>기능을 끄면 기기에 등록된 장소를 함께 지울지 물어봅니다. 앱을 삭제하거나 &quot;계정과 데이터 지우기&quot;를 하면 등록한 장소가 모두 지워집니다.</p>
+<h2>5. 방식이 바뀌면</h2>
+<p>회사가 위치 정보를 서버로 보내는 방식으로 이 기능을 바꾸려면, 관련 법령이 정한 신고와 절차를 먼저 마치고 이용자에게 바뀌는 내용을 알린 뒤 동의를 받겠습니다. 동의하지 않은 이용자의 위치 정보는 서버로 보내지 않습니다.</p>
+<h2>6. 문의</h2>
+<p>HEOZ Studio · [미정: 고객센터_이메일] · [미정: 고객센터_전화]</p>
+
+</main>
+</body>
+</html>
