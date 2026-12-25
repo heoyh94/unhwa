@@ -21,3 +21,5 @@
 ```bash
 bash tools/build-pet.sh "../사주 에이전트"
 ```
+
+- `google847f23d740f04464.html`은 구글 서치콘솔 소유 확인 파일입니다. 지우면 확인이 풀립니다.
