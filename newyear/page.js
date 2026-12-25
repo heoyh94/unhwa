@@ -75,6 +75,22 @@
   function text(el, s) { el.textContent = s; }
   function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
 
+  var score = null;
+  var SHARE_URL = 'https://heoyh94.github.io/unhwa/newyear/';
+  $('share').addEventListener('click', function () {
+    var msg = $('shareMsg'); msg.textContent = '';
+    var body = '2027 신년운세 총운 ' + score + '점';
+    function copy() {
+      var fail = function () { msg.textContent = '복사하지 못했습니다. 주소: ' + SHARE_URL; };
+      if (!navigator.clipboard) { fail(); return; }
+      navigator.clipboard.writeText(body + '\n' + SHARE_URL).then(function () { msg.textContent = '링크를 복사했습니다.'; }, fail);
+    }
+    if (!navigator.share) { copy(); return; }
+    navigator.share({ text: body, url: SHARE_URL }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
+  });
+  // 입력을 바꾸면 앞의 결과를 접는다 (지난 점수가 공유되지 않게)
+  $('form').addEventListener('change', function () { $('result').hidden = true; });
+
   $('form').addEventListener('submit', function (ev) {
     ev.preventDefault();
     var err = $('err'); err.textContent = '';
@@ -108,6 +124,8 @@
     $('lockedMonths').innerHTML = yr.months.slice(3, 7).map(function (m) {
       return '<li><span class="m">' + m.month + '월</span><span class="s">00점</span>' + PH + '</li>';
     }).join('');
+    score = yr.score;
+    $('shareMsg').textContent = '';
     $('result').hidden = false;
     $('result').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
