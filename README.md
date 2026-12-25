@@ -5,3 +5,19 @@
 - https://heoyh94.github.io/unhwa/
 
 문서 원본은 따로 관리하고, 여기에는 완성된 페이지만 올립니다.
+
+## 웹 페이지
+
+약관 외에 앱 소개·맛보기 페이지가 있습니다. 모두 정적 파일이고, 분석 도구를 쓰지 않으며 입력값을 서버로 보내지 않습니다(CSP `connect-src 'none'`).
+
+- `get/` 설치 안내, `newyear/` 신년운세·토정비결, `pet/` 반려동물 궁합, `p/` 궁합 공유 받는 화면
+- 루트 `index.html`은 약관 게시(`publish-legal`)가 덮어쓰므로 손으로 고치지 않습니다.
+- `publish-legal`은 `git add -A`를 하므로, 올리지 않은 변경이 있으면 약관 커밋에 함께 올라갑니다.
+
+### pet/unhwa-pet.js 다시 만들기
+
+앱의 `src/core/pets.ts`·`src/content/pets.ts`·만세력 계산을 고치면 다시 묶습니다. 앱 저장소는 읽기만 합니다.
+
+```bash
+bash tools/build-pet.sh "../사주 에이전트"
+```
