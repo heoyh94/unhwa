@@ -101,7 +101,10 @@
         <p id="basis"></p><p id="detail"></p><p id="insight"></p>
       </details>
       <details id="subjects"><summary>분야별 운세 6가지</summary><dl id="areas"></dl></details>
-      <button id="share" type="button" class="primary"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 7H3v11h14V7h-3M10 13V2M6 5l4-4 4 4"/></svg>오늘의 한마디 공유하기</button>
+      <div class="send">
+        <button id="card-open" type="button" class="primary" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3"/><path d="M3 15l5-5 3 3 2-2 4 4"/><circle cx="13" cy="7" r="1.5"/></svg>포토카드</button>
+        <button id="share" type="button" class="secondary"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 7H3v11h14V7h-3M10 13V2M6 5l4-4 4 4"/></svg>글로 공유</button>
+      </div>
       <p role="status" class="muted" id="notice"></p>
       <textarea id="copy" hidden readonly aria-label="공유할 문구"></textarea>
       <button type="button" class="reset" id="reset">결과 지우고 다시 보기</button>
@@ -118,7 +121,32 @@
       <a id="playBtn" href="https://play.google.com/store/apps/details?id=com.heoyh.unhwa" rel="noopener">Google Play</a>
     </div>
   </section>
+  <section class="help" aria-labelledby="help-title">
+    <h2 id="help-title">오늘의 운세 이용 안내</h2>
+    <div>
+      <details><summary>태어난 시간을 몰라도 볼 수 있나요?</summary>
+        <p>네. 시간을 모르면 생년월일만 입력하세요. 양력과 음력을 고를 수 있고, 음력으로 윤달에 태어났다면 윤달을 표시해 주세요. 태어난 시간을 아는 경우에는 24시간 기준으로 입력할 수 있어요.</p>
+      </details>
+      <details><summary>점수와 풀이는 언제 바뀌나요?</summary>
+        <p>한국 시간으로 매일 자정에 바뀌어요. 앱과 같은 만세력으로 오늘의 점수와 연애·진로·학업·재물·인간관계·컨디션을 계산해요. 풀이 아래 ‘왜 이런 날일까요?’를 열면 오늘의 기운을 더 읽어 볼 수 있어요.</p>
+      </details>
+      <details><summary>공유하면 생일도 보이나요?</summary>
+        <p>이 웹페이지는 생년월일을 기기에서만 계산하고 저장하지 않아요. 포토카드와 공유 문구에도 생일은 들어가지 않아요. 카드에 있는 QR로는 받는 사람이 자기 운세를 볼 수 있어요.</p>
+      </details>
+    </div>
+  </section>
 </main>
+<dialog id="card-dialog" aria-labelledby="card-title">
+  <div class="card-toolbar">
+    <h2 id="card-title">오늘의 포토카드</h2>
+    <button id="card-close" type="button" aria-label="닫기" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+  </div>
+  <img id="card-preview" alt="" width="1080" height="1350">
+  <p id="card-note" role="status">생년월일은 들어가지 않아요. QR은 누구에게나 같은 체험 페이지를 열어요.</p>
+  <div class="send"><a class="primary" id="card-save" download="unhwa.png">이미지 저장</a>
+    <button id="card-send" type="button" class="secondary" hidden>공유하기</button>
+  </div>
+</dialog>
 <footer>
   <div class="more"><a href="../newyear/">2027 신년운세</a><a href="../pet/">반려동물 궁합</a></div>
   <p>만 14세 이상 이용할 수 있어요. 재미로 보는 풀이이며, 건강·법률·투자에 관한 결정은 전문가와 상의해 주세요.</p>

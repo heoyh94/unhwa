@@ -145,3 +145,22 @@ dd{font-size:20px;font-weight:700}
   #reading:not([hidden]){animation:reveal .32s var(--ease)}
   @keyframes reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 }
+.send{display:flex;gap:9px}
+.send>*{flex:1}
+.send .primary,.send .secondary{min-height:54px;padding:10px 5px;gap:7px;font-size:17px;text-decoration:none}
+.send svg,#card-close svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#card-dialog{border:0;border-radius:24px;padding:12px 22px 22px;color:var(--ink);background:#fff;width:min(calc(100% - 22px),488px);max-width:none;max-height:94vh;margin:auto;overflow:auto;box-shadow:0 24px 80px #23161530}
+#card-dialog::backdrop{background:#251829a6;backdrop-filter:blur(6px)}
+body:has(#card-dialog[open]){overflow:hidden}
+.card-toolbar{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+#card-title{font-size:20px;line-height:1.4;margin:0;letter-spacing:-.04em}
+#card-close{display:grid;place-items:center;width:44px;height:44px;background:var(--paper);border-radius:50%;margin-right:-8px}
+#card-preview{display:block;margin:0 auto;width:min(100%,45vh);height:auto;aspect-ratio:4/5;object-fit:contain;border-radius:15px;box-shadow:0 0 0 1px #41290d12,0 7px 24px #301c120c}
+#card-note{margin:17px auto 0;font-size:14px;color:var(--muted);text-align:center;line-height:1.5;max-width:315px;word-break:keep-all;text-wrap:balance}
+#card-dialog .send>*{margin-top:15px}
+@media(max-width:370px){.send .primary,.send .secondary{font-size:15px;gap:4px}.send svg{width:17px}#card-dialog{padding:10px 15px 15px}#card-note{margin-top:9px;font-size:13px}}
+.help{display:grid;grid-template-columns:1fr 2fr;gap:22px;padding:25px 18px 36px;border-top:1px solid var(--hair)}
+.help h2{font-size:20px;letter-spacing:-.045em;margin:9px 0 0}.help details:last-child{border:0}
+.help summary{gap:6px;font-weight:600;padding-block:10px}.help summary:after{flex:none}
+.help details p{max-width:640px;font-size:15px}
+@media(max-width:720px){.help{display:block;padding:23px 8px 16px}.help h2{font-size:18px;margin:0 0 7px}.help summary{font-size:15px}.help details p{font-size:14px}}

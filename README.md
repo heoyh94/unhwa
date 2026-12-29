@@ -27,3 +27,7 @@ bash tools/build-pet.sh "../사주 에이전트"
 ```
 
 - `google847f23d740f04464.html`은 구글 서치콘솔 소유 확인 파일입니다. 지우면 확인이 풀립니다.
+
+### 오늘의 포토카드
+
+`get/`에서 공유할 이미지는 방문자가 버튼을 누를 때 `web/postcard.ts`가 화면에 불러온 그림과 글꼴로 만듭니다. 파일에는 날짜, 점수, 공개 문구와 모든 이용자에게 동일한 `https://heoyh94.github.io/unhwa/get/` QR만 들어갑니다. 기기에 저장하는 일과 공유 앱을 여는 일은 사용자가 직접 누를 때만 이뤄집니다. `toqr` 라이선스는 `get/toqr-LICENSE.txt`에 있습니다. 새 버전을 올린 뒤 앱 저장소에서 `node store/web-today-smoke.mjs --live`로 실제 페이지의 저장과 초기화를 확인합니다.
