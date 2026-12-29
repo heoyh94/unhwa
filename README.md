@@ -10,9 +10,13 @@
 
 약관 외에 앱 소개·맛보기 페이지가 있습니다. 모두 정적 파일이고, 분석 도구를 쓰지 않으며 입력값을 서버로 보내지 않습니다(CSP `connect-src 'none'`).
 
-- `get/` 설치 안내, `newyear/` 신년운세·토정비결, `pet/` 반려동물 궁합, `p/` 궁합 공유 받는 화면
+- `get/` 오늘의 운세 및 설치 안내, `newyear/` 신년운세·토정비결, `pet/` 반려동물 궁합, `p/` 궁합 공유 받는 화면
 - 루트 `index.html`은 약관 게시(`publish-legal`)가 덮어쓰므로 손으로 고치지 않습니다.
 - `publish-legal`은 `git add -A`를 하므로, 올리지 않은 변경이 있으면 약관 커밋에 함께 올라갑니다.
+
+### get/daily.js 다시 만들기
+
+앱 저장소의 `web/daily.ts`가 만세력 및 오늘의 운세 모듈을 가져옵니다. 앱 저장소에서 `npm run web:today` 후 `node store/web-today-smoke.mjs`로 합성 생년월일을 검사합니다. Python의 fontTools 및 Brotli로 글꼴을 줄이고, `store/web-today-cover.mjs`로 링크 미리보기를 만듭니다. 입력값·결과·기기 식별자는 저장하거나 전송하지 않습니다.
 
 ### pet/unhwa-pet.js 다시 만들기
 
