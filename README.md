@@ -18,13 +18,17 @@
 
 앱 저장소의 `web/daily.ts`가 만세력 및 오늘의 운세 모듈을 가져옵니다. 앱 저장소에서 `npm run web:today` 후 `node store/web-today-smoke.mjs`로 합성 생년월일을 검사합니다. Python의 fontTools 및 Brotli로 글꼴을 줄이고, `store/web-today-cover.mjs`로 링크 미리보기를 만듭니다. 입력값·결과·기기 식별자는 저장하거나 전송하지 않습니다.
 
-### pet/unhwa-pet.js 다시 만들기
+### 신년운세와 반려동물 궁합
 
-앱의 `src/core/pets.ts`·`src/content/pets.ts`·만세력 계산을 고치면 다시 묶습니다. 앱 저장소는 읽기만 합니다.
+`newyear/`와 `pet/`은 공통 `preview/pages.js`와 `preview/style.css`를 쓴다. 운화 앱 저장소의 `web/preview.ts`가 앱 만세력, 양력과 음력의 만 14세 검사, 신년운세와 토정비결, 반려동물 궁합을 직접 가져온다. 앱 저장소에서 아래 순서로 확인한다.
 
-```bash
-bash tools/build-pet.sh "../사주 에이전트"
-```
+1. `npm run web:previews`로 스크립트, 글꼴, 그림과 라이선스를 준비한다.
+2. `node store/preview-covers.mjs`로 공유할 때 보이는 미리보기 두 장을 만든다.
+3. `node store/preview-smoke.mjs`로 기존 풀이와 일치하는지, 점수 선택과 공유에 입력 정보가 포함되지 않는지 확인한다. 게시 뒤에는 `--live`를 붙인다.
+
+`pet/unhwa-pet.js`와 `newyear/unhwa-newyear.js`는 이전 버전에서 쓰던 비교용 계산 파일이다. 이전 `page.js`와 함께 새 페이지에서는 불러오지 않는다. `tools/build-pet.sh`는 이전 계산 파일을 만들던 도구로 남겨 둔다.
+
+새해 인사 카드는 생일을 적기 전에도 만들 수 있다. 두 페이지 모두 그림에 점수를 넣는 선택은 매번 꺼진 상태로 시작한다. 점수 공유는 방문자가 별도로 눌렀을 때 점수와 공개 주소만 사용한다. 공통 QR에는 개인별 매개변수가 없다.
 
 - `google847f23d740f04464.html`은 구글 서치콘솔 소유 확인 파일입니다. 지우면 확인이 풀립니다.
 
