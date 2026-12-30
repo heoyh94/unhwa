@@ -121,7 +121,7 @@
     $('result').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
 
-  var SHARE_URL = 'https://heoyh94.github.io/unhwa/pet/';
+  var SHARE_URL = 'https://unhwa.pages.dev/pet/';
   $('share').addEventListener('click', function () {
     var msg = $('shareMsg'); msg.textContent = '';
     var body = '재미로 보는 반려동물 궁합 ' + score + '점';

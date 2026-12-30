@@ -76,7 +76,7 @@
   function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
 
   var score = null;
-  var SHARE_URL = 'https://heoyh94.github.io/unhwa/newyear/';
+  var SHARE_URL = 'https://unhwa.pages.dev/2027/';
   $('share').addEventListener('click', function () {
     var msg = $('shareMsg'); msg.textContent = '';
     var body = '2027 신년운세 총운 ' + score + '점';
